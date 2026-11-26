@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "supabase": {
+    "url": "https://gunkozhtkqddcmlakuhx.supabase.co",
+    "anon_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd1bmtvemh0a3FkZGNtbGFrdWh4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU2OTkxMzIsImV4cCI6MjExMTI3NTEzMn0.mIjKWeSqGzKx9MBkoS8QZiO5cvVblegHi-XnRRJubVs"
+  },
+  "radio": {
+    "manifest": "https://raw.githubusercontent.com/kusert6-dotcom/kulami/main/radio/radio.json"
+  }
+}
