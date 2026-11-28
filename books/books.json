@@ -1,1 +1,16 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "kitap-1",
+      "title": "Kitap Adı",
+      "author": "Yazar",
+      "format": "epub",
+      "file": "books/kitap-1.epub",
+      "cover": "books/kapak/kitap-1.jpg",
+      "size": 1234567,
+      "description": "Kısa açıklama"
+    }
+  ]
+}
 
